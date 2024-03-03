@@ -3893,7 +3893,7 @@ Some new quirks implemented in new OC versions have no analogs in the Clover's c
 
 * * *
 
-[Back on top ↑](#CloverBootloader)
+[Back on top ↑](https://github.com/chris1111/Wifi-Intel-KextsBuilder/wiki/CloverBootloader)
 
 Technical-Background
 ====================
