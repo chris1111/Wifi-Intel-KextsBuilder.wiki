@@ -3934,6 +3934,6 @@ Documentation\_Clover Github: ➤ [Documentation\_Clover Github:](https://github
 
 * * *
 
-[Back on top ↑](https://github.com/chris1111/Wifi-Intel-KextsBuilder/wiki)
 
+[Back on top ↑](https://github.com/chris1111/Wifi-Intel-KextsBuilder/wiki/CloverBootloader)
 
