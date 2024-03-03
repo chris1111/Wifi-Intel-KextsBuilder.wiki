@@ -3941,6 +3941,6 @@ Documentation\_Clover Github: ➤ [Documentation\_Clover Github:](https://github
 
 * * *
 
-[Back on top ↑](#CloverBootloader)
+[Back on top ↑](#page-top)
 
-$('body').scrollspy({ target: '#scroll-spy', offset: 40 })
+
