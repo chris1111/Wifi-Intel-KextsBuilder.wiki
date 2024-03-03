@@ -1,21 +1,3 @@
-
-
-Toggle navigation [Documentation Clover](#page-top) [Doc Clover on Github](https://github.com/chris1111/Documentation_Clover) [Clover Github](https://github.com/CloverHackyColor/CloverBootloader)
-
-Table of contents
-
-*   [CloverBootloader.md](#CloverBootloader)
-*   [Building.md](#Building)
-*   [Configuration.md](#Configuration)
-*   [Design.md](#Design)
-*   [Fixing-DSDT.md](#Fixing-DSDT)
-*   [Installing.md](#Installing)
-*   [Native-speedstep.md](#Native-speedstep)
-*   [OC-integration.md](#OC-integration)
-*   [Technical-Background.md](#Technical-Background)
-
-![1](https://user-images.githubusercontent.com/6248794/164569238-e9372ecc-1534-4dda-a39b-fb86304ea7a5.png)
-
 Welcome to the CloverBootloader
 -------------------------------
 
@@ -36,6 +18,25 @@ Welcome to the CloverBootloader
 *   Clover, rEFIt, XNU, VirtualBox. [The main is EDK2 latest revision](https://github.com/CloverHackyColor/CloverBootloader)
 *   Recent developments and changes in details at [Clover Change Explanations](https://www.insanelymac.com/forum/topic/304530-clover-change-explanations/)
 *   Support forum discussion [AppleLife](https://applelife.ru/threads/clover.42089/) (Russian) [Insanelymac](https://www.insanelymac.com/forum/topic/284656-clover-general-discussion/) (English) [macos86.it](https://www.macos86.it/forum/46-clover/) (Italian)
+
+![1](https://user-images.githubusercontent.com/6248794/164569238-e9372ecc-1534-4dda-a39b-fb86304ea7a5.png)
+
+---------------------------------------------------------
+
+
+Table of contents
+
+*   [CloverBootloader.md](#CloverBootloader)
+*   [Building.md](#Building)
+*   [Configuration.md](#Configuration)
+*   [Design.md](#Design)
+*   [Fixing-DSDT.md](#Fixing-DSDT)
+*   [Installing.md](#Installing)
+*   [Native-speedstep.md](#Native-speedstep)
+*   [OC-integration.md](#OC-integration)
+*   [Technical-Background.md](#Technical-Background)
+
+-----------------------------------------------------
 
 Building
 ========
